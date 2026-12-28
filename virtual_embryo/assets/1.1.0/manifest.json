@@ -1,0 +1,28 @@
+{
+  "version": "1.1.0",
+  "winner": "C0",
+  "seeds": {
+    "31": {
+      "prior": "97891db3d2f5d8cfe79225d504d79b9e93b0662a1f2ac6e95765412a1625d66d"
+    },
+    "53": {
+      "prior": "14933080e4440ec515dc64d75161e5e463ff1c4eb448230fa5a15b30107b3669"
+    },
+    "79": {
+      "prior": "98e5b6e31dfe75cdc3efaa59a60a57cbcebdac70d05aa8f7abbf34c9717bebb7"
+    }
+  },
+  "decoder": "sampled",
+  "cp10k": true,
+  "representation_id": "4ff6abe7961e7189a1d4a14eaf76d7c842ebfa08c6e26b42bb4b3c5e7e1263e2",
+  "source": "v1.0.2a-alpha100",
+  "fresh_validation": {
+    "eval4-truth_rows.npy": "e3c0f99fc865af09802dcd1d38ff8cd9d896d5129bb58d6055dc4fb5f91f8a4e",
+    "eval4-ceiling_rows.npy": "99d25bd3cf723690836ffbee9b8716d78f57d74a22330cd1d510bcd7544c31c1",
+    "eval5-truth_rows.npy": "d6cd812dfcf5bfaaf97b26d0713288804355f528f7f84cacded7c59c7cd57e72",
+    "eval5-ceiling_rows.npy": "7897bc65d5dcb285e2b2610eaab322a165844f8993112b729941c3613a38a368"
+  },
+  "CV_sha256": "61c540e0049a6652708219fe195afa4c53d59e6150f06be27bfba074e94490fb",
+  "selection_sha256": "9fd8804269c806ecde1d127aa26ecd9c8a8f025d9604c451d7f9b0c10f63dfda",
+  "zero": "Second-day growth disabled, same fitted motion and uncorrected endpoints."
+}

@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "source_release": "0.8.7",
+  "representation_id": "4ff6abe7961e7189a1d4a14eaf76d7c842ebfa08c6e26b42bb4b3c5e7e1263e2",
+  "gamma": 0.5,
+  "branches": {
+    "31-zero": {
+      "prior": "55403f7f13a4e161ee08691b95a744282bdd02a1c711b91113df57537b65cb73",
+      "fit": "e2e1cb5631c99952cc2a88a866d5427d991d318678af5cb72ad9b2de6f0ec563"
+    },
+    "31-growth": {
+      "prior": "a4b93ca716017e5696259533c703c32516a2db9cd7c2327e25d9549b6b176451",
+      "fit": "758c518cc7cabcd37fbb05e1aa83f25beb828e4e2bcb338f569fd24112e4d985"
+    },
+    "53-zero": {
+      "prior": "da80a049e7f3810a2e71d4758d636c035b4a64a9534b0862f58d469c39e1672f",
+      "fit": "9260b5bac3b95098b4b8e1f153fc128eb8972d14339fbc68fd53c946aa809f7e"
+    },
+    "53-growth": {
+      "prior": "c14d5b1d575d25a00208f80e7598d40bed621da48cd097d6390e856416d2cb4d",
+      "fit": "58d08e5970c52c59e36938d533f740ed8881f7ce0a35f09feae13d4a3cded6c7"
+    },
+    "79-zero": {
+      "prior": "3f930ac791eda44b4cefd5e74b61bfe770dead9ed1e1bc7b8b3840b1b4672b4d",
+      "fit": "43fa900bce5b52b72149709e8b6717760879ab3c798bed4a2b3f7f783a53f9a6"
+    },
+    "79-growth": {
+      "prior": "48f0b1cf3bc336420199845f8e1e0e6fb0705e1e2d23cd4cdbceaff5535f521e",
+      "fit": "a57757ce22c852e7c85c4c7313df348aefaf7f277152196f0b43e896c0bf4787"
+    }
+  },
+  "reference_h5ad_sha256": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+  "motion_config": {
+    "hidden_dim": 64,
+    "batch_size": 256,
+    "readout_steps": 180,
+    "warmup_steps": 300,
+    "joint_steps": 400,
+    "learning_rate": 1e-05,
+    "readout_learning_rate": 0.01,
+    "max_step": 0.125,
+    "diffusion": 0.005,
+    "sinkhorn_epsilon": 6.0,
+    "sinkhorn_iterations": 48,
+    "joint_strength": 1.0,
+    "weight_decay": 0.01,
+    "growth_rate_bound": 0.0,
+    "growth_learning_rate": 0.01,
+    "growth_shrinkage": 0.05,
+    "balance_types": true,
+    "tail_sampling_alpha": 0.0,
+    "region_strength": 0.0,
+    "drift": "type_dissipative",
+    "anchor_count": 32,
+    "bandwidth_multiple": 2.0,
+    "speed_multiple": 2.0,
+    "anchor_smoothness": 0.0,
+    "initialize_mean_displacement": false,
+    "mlp_activation": "silu",
+    "gmr_kappa": 0.1,
+    "shape_strength": 0.0,
+    "shape_min_ess": 16,
+    "freeze_gmr_velocity": false,
+    "latent_scale_mode": "zscore",
+    "kernel_scale_mode": "radius",
+    "normalize_sinkhorn_by_dim": true,
+    "dissipative_kappa": 0.05,
+    "proxy_strength": 0.1,
+    "dissipative_residual": false,
+    "source_type_first_day": true,
+    "expr_mean_loss_weight": 0.0,
+    "prototype_count": 512,
+    "uot_epsilon": 6.0,
+    "uot_tau": 5.0,
+    "uot_bandwidth": 1.0,
+    "uot_growth": false,
+    "uot_alpha": 0.75
+  },
+  "reference_npz_sha256": "d8bd06912d3398b6d3259637accb3f308b51791ba01436708d9c91df7535fc24",
+  "validation": {
+    "target_sha256": "974e04e7fe64fb96142f17994a9678d4cebd4f1868dec4de034eda4245b7dd6c",
+    "files": {
+      "reference_rows.npy": "94b38ded48fa64a8821615a793de395061b7648962ee90dedf567e7132e0d3a5",
+      "eval1-truth_rows.npy": "9f6340f73faf1939072816e9574b7102e9f466c127729e3f6481aa4eb367df89",
+      "eval1-ceiling_rows.npy": "b5f450584d34bb45e896dabe616d7615fe391362e6e962ed0fcbe4d2fbbe164c",
+      "eval2-truth_rows.npy": "11cc3c4c9e2349e09a07e94661f63181fe6e5754ec8361dfd302ea2ccab413e7",
+      "eval2-ceiling_rows.npy": "c91082b27a0bb0c7a1b9852ceea09842169dc947b2408f0d16c1abdb3ecc3c51",
+      "eval3-truth_rows.npy": "004fccedea4a0a13ce0eb747711e28ae0d2c454f638f899fb5b6fd22be579c68",
+      "eval3-ceiling_rows.npy": "b0825d1ed2d99133f074bc1c2a1eaee0b963418f5fb709cabb081886a6fbaf31"
+    },
+    "scorer_seed": 0
+  },
+  "training_latents": {
+    "E8.5_latents.npz": "685e2b78539bd689891493582154148e952e6af1bcf88cea1a463159bdb6d969",
+    "E9.5_latents.npz": "8fbc006b6da8d908e7a3e185b454c73c15e27e1f467ccb75ec56c255343c4ce9"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "common": {
+    "hidden_dim": 64,
+    "anchor_count": 64,
+    "speed_multiple": 2.0,
+    "diffusion": 0.01,
+    "growth_rate_bound": 0.0,
+    "initialize_mean_displacement": true,
+    "batch_size": 64,
+    "readout_steps": 180,
+    "warmup_steps": 120,
+    "joint_steps": 1380,
+    "weight_decay": 0.01,
+    "max_step": 0.125
+  },
+  "candidates": {
+    "affine": {"drift": "affine"},
+    "mlp_silu": {"drift": "mlp", "mlp_activation": "silu"},
+    "local_h2": {"drift": "bounded_local", "bandwidth_multiple": 2.0},
+    "gmr_affine_m4": {"drift": "gmr_affine"},
+    "leaky_sigmoid_h64": {"drift": "leaky_sigmoid_field"}
+  }
+}

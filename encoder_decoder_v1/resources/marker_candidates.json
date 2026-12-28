@@ -1,0 +1,496 @@
+[
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "NCC"
+    ],
+    "gene_id": "Sox10",
+    "source_id": "Soldatov2019",
+    "source_url": "https://doi.org/10.1126/science.aas9536",
+    "literature_stage": "mouse E9.5 neural crest atlas",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "NCC"
+    ],
+    "gene_id": "Sox10",
+    "source_id": "Soldatov2019",
+    "source_url": "https://doi.org/10.1126/science.aas9536",
+    "literature_stage": "mouse E9.5 neural crest atlas",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "NCC-derived"
+    ],
+    "gene_id": "Twist1",
+    "source_id": "Soldatov2019",
+    "source_url": "https://doi.org/10.1126/science.aas9536",
+    "literature_stage": "mouse E9.5 neural crest atlas",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "JCF"
+    ],
+    "gene_id": "Mab21l2",
+    "source_id": "Tyser2021",
+    "source_url": "https://doi.org/10.1126/science.abb2986",
+    "literature_stage": "mouse early heart crescent/JCF, earlier than E8.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "JCF"
+    ],
+    "gene_id": "Tbx18",
+    "source_id": "Tyser2021",
+    "source_url": "https://doi.org/10.1126/science.abb2986",
+    "literature_stage": "mouse early heart crescent/JCF, earlier than E8.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "JCF"
+    ],
+    "gene_id": "Hand1",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "JCF"
+    ],
+    "gene_id": "Sfrp5",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "Proepicardium"
+    ],
+    "gene_id": "Upk3b",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "Proepicardium"
+    ],
+    "gene_id": "Ccbe1",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "Proepicardium"
+    ],
+    "gene_id": "Sfrp5",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "Proepicardium"
+    ],
+    "gene_id": "Mab21l2",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "Proepicardium"
+    ],
+    "gene_id": "Tbx18",
+    "source_id": "Zhang2021",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9308985/",
+    "literature_stage": "mouse early heart fields and proepicardial/pericardial states",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Myl2",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Irx4",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Nppa",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Cited1",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Bmp10",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Itga6",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Hey2",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "LV-CM",
+      "RV-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Mycn",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Myl2",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Irx4",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Nppa",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Cited1",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Bmp10",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Itga6",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Hey2",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "V-CM",
+      "OFT/RV-CM"
+    ],
+    "gene_id": "Mycn",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "aSHF",
+      "pSHF"
+    ],
+    "gene_id": "Isl1",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "aSHF",
+      "pSHF"
+    ],
+    "gene_id": "Isl1",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "AVC-CM"
+    ],
+    "gene_id": "Bmp2",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "AVC-CM"
+    ],
+    "gene_id": "Tbx3",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E8.5",
+    "target_types": [
+      "AVC-CM"
+    ],
+    "gene_id": "Rspo3",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "AVC-CM"
+    ],
+    "gene_id": "Bmp2",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "AVC-CM"
+    ],
+    "gene_id": "Tbx3",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  },
+  {
+    "stage": "E9.5",
+    "target_types": [
+      "AVC-CM"
+    ],
+    "gene_id": "Rspo3",
+    "source_id": "Li2016",
+    "source_url": "https://doi.org/10.1016/j.devcel.2016.10.014",
+    "literature_stage": "mouse E8.5/E9.5/E10.5; some markers validated E12.5",
+    "expected_direction": "higher_than_other_cells",
+    "source_type": "literature_candidate",
+    "scope": "Candidate transfer to local annotation; requires training-data support"
+  }
+]

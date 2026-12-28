@@ -1,0 +1,182 @@
+{
+  "family": "Route 4 DB-BiFM",
+  "experiment": "v0.8.7 early precheck only",
+  "registered": "2026-12-07T23:53:12.142315+08:00",
+  "orthogonality": {
+    "decision": "proceed on available mechanism evidence",
+    "Route3_v2": "Route3-v2 is a named optional candidate in stage5_v087_selection. The local Route3 mechanism in stage4/full_gene_transport uses 3A fitted prototype assignments, conditional transported prototype gene statistics and local coupled expression transfer. No separate runnable Route3-v2 fit found here. DB-BiFM learns individual-cell bidirectional neural velocities with straight-line conditional flow matching, a cycle penalty and integrated velocities; outputs use the fixed decoder. No prototype expression tables or local expression parameter fitting.",
+    "A": "3A and its within-type variant use type-stratified prototypes, a UOT coupling and kernel interpolation. No persistent prototypes, typed kernels or label sampling in Route4. Shared use of transport alone is not shared model mechanism.",
+    "B": "3B uses type-centroid velocities, a dissipative matrix, distribution fitting/joint type losses. Route4 has no type readout, type or expression loss, explicit damping matrix, Brownian noise or 3B weights. A Lipschitz bound does not imply volume preservation."
+  },
+  "zero_callback": "Grid and gates transcribed from coordinator. Remaining numerical choices are single theoretical/engineering priors fixed before any Route4 holdout metrics, with optimizer update/batch budget from the early training interface. No historical failed formal-seed values, gradients, or failed 3A grid metrics used. No further search, adaptive training length or threshold edits.",
+  "split": {
+    "stages": [
+      "E8.5",
+      "E9.5"
+    ],
+    "train_rows": [
+      13433,
+      13647
+    ],
+    "holdout_rows": [
+      3354,
+      3410
+    ],
+    "fit": "Only split == train. Strip annotations before fitting, density estimation, OT, normalization and growth. No training on holdout.",
+    "eval": "stage0 r3 exact ordered validation + test union, full held populations and measured coarse type labels; Stage3 LatentGate. Means by observed source and target classes, source memberships retained on paths, separately weighted prediction per source class. Record exact counts/proportions of both observed samples (also types excluded by n<20). No nearest-type relabeling, no type classifier or type-dependent selection beyond registered gates."
+  },
+  "seeds": {
+    "primary": 17,
+    "auxiliary": [
+      23,
+      47
+    ],
+    "reserved_formal": [
+      31,
+      53,
+      79
+    ],
+    "output": 17,
+    "score": 0,
+    "assertion": "precheck set disjoint from formal set; training accepts only active precheck seed"
+  },
+  "isolation": "No arbitrary data path or stage CLI. Fixed allowlist for early latents, stage0 split manifest and ordered indices, released decoder and early expression H5ADs only. E10.5/E12.5 interfaces disabled; no historical scored runs. Early H5AD expression read only after both latent gates. No Misty, version or release change.",
+  "grid": [
+    {
+      "id": "R4-01",
+      "alpha": 0.0,
+      "cycle": 0.05,
+      "kinetic": 0.001
+    },
+    {
+      "id": "R4-02",
+      "alpha": 0.0,
+      "cycle": 0.05,
+      "kinetic": 0.005
+    },
+    {
+      "id": "R4-03",
+      "alpha": 0.0,
+      "cycle": 0.05,
+      "kinetic": 0.02
+    },
+    {
+      "id": "R4-04",
+      "alpha": 0.0,
+      "cycle": 0.2,
+      "kinetic": 0.001
+    },
+    {
+      "id": "R4-05",
+      "alpha": 0.0,
+      "cycle": 0.2,
+      "kinetic": 0.005
+    },
+    {
+      "id": "R4-06",
+      "alpha": 0.0,
+      "cycle": 0.2,
+      "kinetic": 0.02
+    },
+    {
+      "id": "R4-07",
+      "alpha": 0.35,
+      "cycle": 0.05,
+      "kinetic": 0.001
+    },
+    {
+      "id": "R4-08",
+      "alpha": 0.35,
+      "cycle": 0.05,
+      "kinetic": 0.005
+    },
+    {
+      "id": "R4-09",
+      "alpha": 0.35,
+      "cycle": 0.05,
+      "kinetic": 0.02
+    },
+    {
+      "id": "R4-10",
+      "alpha": 0.35,
+      "cycle": 0.2,
+      "kinetic": 0.001
+    },
+    {
+      "id": "R4-11",
+      "alpha": 0.35,
+      "cycle": 0.2,
+      "kinetic": 0.005
+    },
+    {
+      "id": "R4-12",
+      "alpha": 0.35,
+      "cycle": 0.2,
+      "kinetic": 0.02
+    }
+  ],
+  "model": {
+    "dim": 30,
+    "width": 64,
+    "hidden_layers": 1,
+    "activation": "tanh",
+    "field": "separate forward and auxiliary reverse fields, input [work coordinates,2*t-1]. Each is skip Linear(input,30,bias=False) + Linear(tanh(Linear(input,64)),30). Default Torch Linear initialization; skip weight initialized zero. Reverse clock s=1-t from target. Residual Euler transport.",
+    "spectral": "Before first use and after every Adam update, exactly normalize each weight by max(1, sigma_max/cap) using SVD in float64, casting divisor to parameter dtype. Caps 1 (skip) and 1.5 (hidden and output); upper bound on spatial velocity Lipschitz constant 3.25. No explicit dissipative term.",
+    "euler_steps": 4,
+    "work": "float32 CPU, raw z centered at equal-stage pooled mean and divided by scalar equal-stage pooled RMS deviation (floored at 1e-6); return raw-space float64 predictions for Stage3."
+  },
+  "fit": {
+    "updates": 700,
+    "batch": 256,
+    "cycle_batch": 64,
+    "optimizer": "Adam lr=0.002, betas=(0.9,0.999), eps=1e-8, no weight decay or scheduler. No early stopping. Torch one thread, BLAS one thread.",
+    "density": "Within-stage exact Euclidean cKDTree k=16 neighbors excluding self, workers=1. kNN density proportional to r^-30. Sample probability proportional to clip((max(r,1e-6)/max(median(r),1e-6))^(30*alpha),0.5,2). Sample with replacement; alpha=0 uniform.",
+    "coupling": "Fresh independent source/target density-balanced minibatches each update. Exact balanced quadratic OT between equal cells by scipy.optimize.linear_sum_assignment on squared Euclidean distance. Deterministic plan for each batch; cache indices and density radii by seed/alpha for identical comparisons across cycle/kinetic weights. Time and initialization draws identical across grid per seed.",
+    "rng": "NumPy default_rng(seed) OT draws. Torch manual_seed(seed) network initialization, separate CPU Generator(seed) for uniform times. Growth minibatch RNG independent default_rng(seed+1000), growth head torch seed+1000. No second motion fit for growth.",
+    "objective": "Let u=y-x, t uniform per pair, q=(1-t)x+ty. Lfm=0.5*(mean((vf(q,t)-u)^2)+mean((vr(q,1-t)+u)^2)). Lkin=0.5*(mean(vf^2)+mean(vr^2)) on interpolants. Lcyc=0.5*(MSE(R(F(x)),x)+MSE(F(R(y)),y)) on first 64 paired rows, four Euler steps each leg. Minimize Lfm + lambda_cyc*Lcyc + lambda_kin*Lkin. This replaces endpoint Sinkhorn/joint type/expression losses; OT supplies pairings only.",
+    "growth": "zero: fixed unit per-particle mass, normalized uniform. growth: frozen identical motion. Separate 31->32->1 tanh MLP with tanh output times 0.5; default Linear initialization. Integrate along four forward Euler start-of-step states. Uniform iid train minibatches, independent of balancing. Solve target-exact, KL source-relaxed entropic minibatch OT between transported and observed endpoint cells; cost ||z-y||^2/30, product uniform entropy epsilon=0.15, source KL tau=1, 48 scaling iterations in float64, exact last target scaling. Regress integrated rate by MSE against clip(log(row_mass/(1/B)),-0.5,0.5). Targets are local relative mass, not absolute cell counts. Adam 40 steps lr=.003 same betas/eps. Forecast weights normalized exp(integral)."
+  },
+  "gates": {
+    "all_AND": true,
+    "latent": "project Stage3 LatentGate: exactly eleven measurable shared types (>0 cosine each, >=20 rows in each held stage); inclusive variance ratio [0.85,1.15], SW strictly below copy. Both arms must also meet all branch ceilings and floors before any expression.",
+    "min_cosine": {
+      "zero": 0.655,
+      "growth": 0.6602
+    },
+    "blood_cosine_min": 0.8,
+    "sw_max": {
+      "zero": 0.5237,
+      "growth": 0.4731
+    },
+    "expression": "Use frozen decoder, stage2 systematic resampling and coupled hurdle sample transfer, CP10K, output=17, score=0. Existing stage3_expression.check_expression: DES and DCS strictly above measured copy, MMD_u strictly below copy, variogram <= .9 of C and <= .9 of C_residual, absolute nonzero-rate error <= .02. Copy is measured source. Both arms must pass all six. Skipped expression is null; never impute MMD."
+  },
+  "selection": "Primary 17, all 12. Rank qualified by max SW ascending, min class cosine descending, arithmetic mean expression mmd_u ascending, then grid id ascending for exact ties. Top 3 at most. Run both auxiliary seeds for each finalist. Require every branch on all three seeds to pass every gate, aggregate over all six arms using same max/min/mean key and id tie breaker. Unique winner or none.",
+  "stop": "No primary survivor or no all-seed survivor => S4-Fail, stop whole family and return D4. On S4-Pass export unique early winner and stop at P4 scope; coordinator manages remaining acceptance. Never run formal seeds or use E10.5 / E12.5.",
+  "fingerprints": {
+    "embryo_dynamics/stage4.py": "263768e2b920e6ce139b07cef7ac966054ce9da1649b84e673a2ed1c86a463ad",
+    "embryo_dynamics/full_gene_transport.py": "49bcbd2b491c86e83c57d85beb926ac53b1eb90b55bd286f48edd2c46aa7413a",
+    "embryo_dynamics/drift/unbalanced_ot.py": "2fcab8102004a547d3e36a51aac4b876664275a102d5cf35d6bdd2b717917926",
+    "embryo_dynamics/drift/type_dissipative.py": "97f04dd3a9b4ec3d9499e8297c1245d368c1f21159c3e4939048a0d278b42ab5",
+    "embryo_dynamics/stage3_v087.py": "d704167d5cca3d1ea02bc070338e4eb1c1e2a275455f0d4d47c0b047125cf919",
+    "embryo_dynamics/stage5_v087_selection.py": "a77ea385569ebdf7255e630490023bb66d2a06513456041c8a76dadb5956f78b",
+    "embryo_dynamics/stage1.py": "4718a7852ab7893b932d9212285f5fbe6221218c02de99c338916aac3248a9a7",
+    "embryo_dynamics/stage3.py": "17ff60fc2893044f42e3144a738fd3ca3803a03b272b1f99940eff014efea43d",
+    "embryo_dynamics/stage3_expression.py": "876386543d23283702a6da368b149460ea4e0a3aa33ac3362b60695c475a602b",
+    "embryo_dynamics/stage2.py": "6aee27633cd39b0339ae2e0b98cf4c4178ee78f21d72cdb40bb7b0aa30700c10",
+    "embryo_dynamics/diagnostics_early.py": "3112803c91c4c926105d216d38a50cfb2eff1799cdd1c4463d72158da78cd64c",
+    "embryo_dynamics/evaluate.py": "4b67c8fcdcd61e0ea79de853a8756911807500c4ad40f24dc21561938a0491dd",
+    "embryo_dynamics/expression_transport.py": "894a9afbe0a98394360788fba66fb4629f645c751b391f1766c43a71bc81dcca",
+    "embryo_dynamics/metrics/t1.py": "6bde83e88c03d1cc7bf5cf1a1bfe30a1315739c01c0bbce9c736e4b91f2f08f4",
+    "encoder_decoder_v1/encoder_decoder.py": "c04cbadd58d6b664926a8d22d82bc19a7d9c548876cf2f8590cc67f4ab131036",
+    "data/latents/manifest.json": "28ddb7130a0be572bcce9b951eacf8f0a807f09b2b19d7433e14761c6e698c70",
+    "runs/v0.8.1-stage0-diag-r3/manifest.json": "c9dd1495e57406070cd0f87716730c389e26a0b34ae41f1fafaeeadfdd593c7e",
+    "runs/v0.8.1-stage0-diag-r3/E8.5_holdout_rows.npy": "964c6ffb815a10c9a78d7c31139fa223a4709977993a341f79dae85041426ada",
+    "runs/v0.8.1-stage0-diag-r3/E9.5_holdout_rows.npy": "4cd310711cbfdd883aba14bf483750403bbfbeea6c235e397c6fda1d17bbb9ae",
+    "data/latents/E8.5_latents.npz": "685e2b78539bd689891493582154148e952e6af1bcf88cea1a463159bdb6d969",
+    "data/latents/E9.5_latents.npz": "8fbc006b6da8d908e7a3e185b454c73c15e27e1f467ccb75ec56c255343c4ce9",
+    "encoder_decoder_v1/model/model.npz": "0cf8f2d8a621503b2f0601d0eaae1be7d9895322c4bc6a79a7a1e6b473dd2151",
+    "encoder_decoder_v1/model/metadata.json": "fb23ebc28bbdd89feb346581d1bfdd7075c6b717190eb7a9c114841f7736cfb3",
+    "encoder_decoder_v1/model/selected_genes.txt": "5504c8a7426fbc9f1046e1d01fc3316c4427dca580064b906fbe28107c9d1a5e",
+    "encoder_decoder_v1/model/output_genes.txt": "e9a68b2793b4756a900a404f9bf2f0050e9d828a21ab3524c3be3740e2b2f396"
+  }
+}

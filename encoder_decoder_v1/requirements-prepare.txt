@@ -1,0 +1,5 @@
+# Additional dependencies for gene selection, fitting, or legacy-model export.
+-r requirements.txt
+pandas==2.2.2
+torch==2.4.0
+threadpoolctl==2.2.0

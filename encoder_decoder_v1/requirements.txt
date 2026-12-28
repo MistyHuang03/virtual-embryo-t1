@@ -1,0 +1,3 @@
+# Encoding and recovery, including loading the bundled model (CPU).
+numpy==1.26.4
+scipy==1.13.1

@@ -1,0 +1,16 @@
+{
+  "description": "Numerical implementation extracted from the current local project; runtime is self-contained.",
+  "sources": {
+    "dimred_recovery/panel_c.py": "818017678841437188315792b0e984a05ce90714703f1d0aa0261a766f31edad",
+    "dimred_recovery/type_projection.py": "9ce607fb29579e0a37843196f3104c8dcfa34f4d4845a276b072a5664fda29db",
+    "dimred_recovery/models.py": "ce9f59a699aa92149b2f9993e4087c782ef0d5d1863c8dada2636cd8db2def89",
+    "dimred_recovery/recovery.py": "fa65a83655a5633dedd3585601e32518e2702ca8b4cf57cdc4f95c914e1d670c",
+    "dimred_recovery/data.py": "7c7ca3b5a71438403fedfa5ebd56ac73753bf6accf0a8590405f6d1f564ec8ff"
+  },
+  "extraction": {
+    "selection": "Original quota, ranking, calibration, literature and factor helpers; new independent data adapter and one-selection entry.",
+    "projection": "Original type_distribution and fit_type_projection functions.",
+    "training": "PCA two-part branch with matching initialization, loss and gradients.",
+    "runtime": "NumPy/SciPy serialization and inference for the continuous original mean."
+  }
+}
